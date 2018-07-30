@@ -1,0 +1,1 @@
+1. Q : How to start? A : Refer to the GOG section of the Wiki
